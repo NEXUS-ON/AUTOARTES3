@@ -1,0 +1,17 @@
+{
+  "name": "auto-artes-portal",
+  "version": "1.4.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "demo": "node server.mjs --demo",
+    "test": "node --test scripts/portal.test.mjs",
+    "test:panel": "node --test scripts/panel-cloud.test.mjs",
+    "carga": "node scripts/carga.mjs",
+    "movil": "python3 scripts/mobile.py"
+  }
+}
